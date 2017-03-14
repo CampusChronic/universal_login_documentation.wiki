@@ -8,5 +8,7 @@ Let's break down the different section of the link
 redirect_uri=https%3A%2F%2Fgoshensoftinc.herokuapp.com%2Foauth2%2Fcallback : This is the Redirect URI which is url encoded here.
 
 When user clicks on this link, he/she get redirected here 
+![](https://github.com/CampusChronic/universal_login_documentation/blob/master/images/Screen%20Shot%202017-03-14%20at%209.36.25%20PM.png)
 
+The authenticate with their deals4meals email and password
 
