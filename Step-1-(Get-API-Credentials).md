@@ -1,1 +1,2 @@
-* ### Log into your campus credit account and click on the developer tab, you should see a view like this
+**Log into your campus credit account and click on the developer tab, you should see a view like this**
+![](https://github.com/CampusChronic/universal_login_documentation/blob/master/images/Screen%20Shot%202017-03-14%20at%208.15.40%20PM.png)
